@@ -11,6 +11,7 @@ verification and reward-hacking detection in multi-turn LLM reasoning pipelines.
 
 | Repository | What it is |
 |---|---|
+| [**weld-cracks-from-raw-ultrasound**](https://github.com/ik-786/weld-cracks-from-raw-ultrasound) | Raw signals between 24 ultrasonic elements, and papers that are only roughly right: write a program that finds every crack in 20 unseen welds to half a millimetre. My reference gets all 20. A frontier agent worked on it for almost four hours and got 9. |
 | [**unknown-cpu-from-bus-captures**](https://github.com/ik-786/unknown-cpu-from-bus-captures) | A processor without a manual and twelve recordings of its bus: write an emulator that is right to the clock on 24 unseen programs. A frontier agent got 19 of them, because three rules did not show in the recordings. After I had closed those gaps, a second run got all 24. |
 | [**centimetre-gps-from-raw-samples**](https://github.com/ik-786/centimetre-gps-from-raw-samples) | From the raw samples of two GPS antennas to the vector between them, within 2 cm. Checked against GNSS-SDR and RTKLIB. A frontier agent solved it, in three and a half hours and 3,900 lines. |
 | [**reward-hacking-detector**](https://github.com/ik-786/reward-hacking-detector) | Finds coding agents that pass their tests without solving the task: 48 of 48 template hacks and 7 of 8 held-out evasive ones, with no honest solution flagged. |
